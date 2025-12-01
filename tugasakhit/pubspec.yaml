@@ -1,0 +1,51 @@
+name: tugasakhit
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+    
+  # --- Database ---
+  supabase_flutter: ^2.8.0 
+   
+  # --- State Management (Manajer) ---
+  provider: ^6.1.2
+
+  # --- Format Tanggal & Waktu ---
+  intl: ^0.19.0
+  timezone: ^0.9.2
+
+  # --- Notifikasi (Alarm) ---
+  flutter_local_notifications: ^17.0.0
+
+  # --- Lokasi & Peta (Cuaca) ---
+  geolocator: ^12.0.0
+  geocoding: ^3.0.0
+
+  # --- Internet & Gambar ---
+  http: ^1.2.1
+  image_picker: ^1.1.2
+  url_launcher: ^6.3.0
+  
+  # --- Tampilan (Font) ---
+  google_fonts: ^6.2.1
+ 
+  
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
+  
